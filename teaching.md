@@ -13,4 +13,7 @@ title: Teaching
 - **Spring 2026**:
   - LING 385: Human Language as Computation
   - Professor: Khalil Iskarous
+ - **Spring 2027**:
+   - PSYC 100: Introduction to Psychology
+   - Professor: Lucy Kyoung-sook Kim
 
